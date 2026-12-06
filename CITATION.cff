@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this 51-target TESS x Gaia DR4 cross-domain contradiction catalog, please cite this archive."
+title: "Cross-Domain Contradiction Audit of 4,828 TESS Planet Candidates Against Live Gaia DR4 (AS-004)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://slopdealer.com/research/papers/as-004/"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+keywords:
+  - "exoplanets"
+  - "TESS"
+  - "Gaia DR4"
+  - "Non-Single Stars"
+  - "multi-modal audit"
