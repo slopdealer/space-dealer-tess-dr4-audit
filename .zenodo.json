@@ -1,5 +1,5 @@
 {
-  "title": "Cross-Domain Contradiction Audit of 4,828 TESS Planet Candidates Against Live Gaia DR4 (AS-004)",
+  "title": "Cross-survey consistency screen of 4,828 TESS planet candidates, with a Gaia DR4 check of the 15 top-ranked hosts (AS-004)",
   "upload_type": "dataset",
   "description": "Public multi-domain anomaly and contradiction catalog auditing 4,828 NASA TESS Planet Candidates (2,799 purified PCs after excluding 2,029 prior-killed/EB artifacts) across TESS photometry, Gaia DR3 astrometry/RVS, APOGEE DR17, HARPS SERVAL vs DRS reductions, HGCA/Kervella proper-motion anomalies, BEER/secondary modulation, pulsations/flares, TTVs, and a 22-star ZTF chromatic pilot (honest null: 0/22 >= 5 sigma). Surfaces 51 clean multi-domain contradictions across 6 physical classes. Live ESA Gaia DR4 TAP cross-checks on the Top 15 finalists (15/15 matched) immediately resolve 7 systems as newly published Gaia DR4 NSS two-body orbits (4: TOI-1139.01, TOI-7053.01, TOI-4416.01, TOI-1982.01) or astrometric accelerations (3: TOI-6246.01, TOI-201.02, TOI-6650.02), leaving 8 astrometrically quiet open mysteries (including TOI-4588.01, TOI-196.01, TOI-3185.01, and TOI-5380.01) for targeted follow-up. Published by Space Dealer \u00b7 Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-004/).",
   "creators": [

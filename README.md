@@ -1,4 +1,6 @@
-# Cross-Domain Contradiction Audit of 4,828 TESS Planet Candidates Against Live Gaia DR4
+# Cross-survey consistency screen of 4,828 TESS planet candidates, with a Gaia DR4 check of the 15 top-ranked hosts (AS-004)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 [![Paper ID](https://img.shields.io/badge/Paper%20ID-AS--004-111827?style=flat-square)](https://slopdealer.com/research/programs/astronomy/)
 [![Program](https://img.shields.io/badge/Program-Space%20Dealer%20Astronomy-0f4c81?style=flat-square)](https://slopdealer.com/research/programs/astronomy/)
@@ -14,8 +16,8 @@
 Rather than hunting routine transits, we cross-examined **`4,828` NASA TESS Planet Candidates (`PC`s)** (`4,692` unique TIC stars) across **7 independent astronomical domains** - TESS light curves, Gaia DR3/DR4 astrometry and RVS radial velocities, APOGEE DR17, HARPS `SERVAL` vs `DRS` chromatic pipelines, Hipparcos-Gaia proper-motion anomalies (`PMa`), BEER phase-curve tides, stellar pulsations/flares, transit timing variations (`TTV`s), and a 22-star ZTF chromatic pilot - specifically to isolate systems where independent instruments **directly contradict each other**.
 
 - **`51` clean multi-instrument contradictions (`1.82%`):** After scrubbing `2,029` prior-killed or eclipsing-binary artifacts from the `4,828` PCs, **`51` clean contradictions** (`40` `HIGH_INTEREST_CONTRADICTION` + `11` `NOVEL_CONSTRUCTION_RESIDUAL`) survive across `2,799` purified candidates.
-- **Day-4 Gaia DR4 solves `7 of the Top 15` immediately:** Cross-matching all `15/15` top finalists against live 66-month ESA Gaia DR4 resolves **`4` newly published binary orbits** (`TOI-1139.01`, `TOI-7053.01`, `TOI-4416.01`, `TOI-1982.01`) and **`3` nonlinear astrometric accelerations** (`TOI-6246.01`, `TOI-201.02`, `TOI-6650.02`).
-- **`8` live open mysteries:** The remaining **`8` finalists** stay astrometrically quiet even in 66-month Gaia DR4 despite strong multi-domain tensions, providing a clean, prioritized observational follow-up catalog (`TOI-4588.01`, `TOI-196.01`, `TOI-3185.01`, `TOI-5380.01`, `TOI-4597.01`, `TOI-6798.01`, `TOI-7235.01`, `TOI-4768.01`).
+- **Gaia DR4 lists an orbit or acceleration for `7 of the Top 15` (no matched control yet):** Cross-matching all `15/15` top finalists against live 66-month ESA Gaia DR4 resolves **`4` newly published binary orbits** (`TOI-1139.01`, `TOI-7053.01`, `TOI-4416.01`, `TOI-1982.01`) and **`3` nonlinear astrometric accelerations** (`TOI-6246.01`, `TOI-201.02`, `TOI-6650.02`).
+- **`8` finalists with quiet Gaia DR4 astrometry (3 are velocity variable in DR4):** The remaining **`8` finalists** stay astrometrically quiet even in 66-month Gaia DR4 despite strong multi-domain tensions, providing a clean, prioritized observational follow-up catalog (`TOI-4588.01`, `TOI-196.01`, `TOI-3185.01`, `TOI-5380.01`, `TOI-4597.01`, `TOI-6798.01`, `TOI-7235.01`, `TOI-4768.01`).
 - **Honest null published alongside positives:** Our 22-star ZTF multi-color chromatic pilot returned **`0 / 22`** detections at `>= 5 sigma` (max `2.77 sigma` on `TOI-7024.01`), documented transparently as Class `C6`.
 
 ![Cross-Domain Contradiction Audit of 4,828 TESS Planet Candidates Against Gaia DR4](fig1_tess_dr4_contradiction_audit.png)
@@ -79,3 +81,7 @@ OVERALL_PASS: True | Errors: 0
 2. **Honest null preserved:** Class `C6` (ZTF chromatic pilot) yielded `0/22` stars above `5 sigma` and is kept explicitly in the archive.
 
 If you use this catalog or follow up any target, please cite `CITATION.cff` (Sean Russell, 2026, Space Dealer, Slop Dealer Research Institute).
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the NASA TESS mission, with data from the Mikulski Archive for Space Telescopes (MAST); the Zwicky Transient Facility; the Hipparcos mission; the APOGEE survey. Earlier designations and papers for individual objects are credited in the tables and notes above.

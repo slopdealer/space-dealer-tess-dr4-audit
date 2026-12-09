@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this 51-target TESS x Gaia DR4 cross-domain contradiction catalog, please cite this archive."
-title: "Cross-Domain Contradiction Audit of 4,828 TESS Planet Candidates Against Live Gaia DR4 (AS-004)"
+title: "Cross-survey consistency screen of 4,828 TESS planet candidates, with a Gaia DR4 check of the 15 top-ranked hosts (AS-004)"
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-06"
